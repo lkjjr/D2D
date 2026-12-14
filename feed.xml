@@ -3,12 +3,65 @@
     <title>Darkroom 2 Digital</title>
     <link href="https://lkjjr.github.io/D2D/feed.xml" rel="self" />
     <link href="https://lkjjr.github.io/D2D" />
-    <updated>2026-10-15T13:54:21-04:00</updated>
+    <updated>2026-12-14T12:51:40-05:00</updated>
     <author>
         <name>lk</name>
     </author>
     <id>https://lkjjr.github.io/D2D</id>
 
+    <entry>
+        <title>Digital Darkroom?</title>
+        <author>
+            <name>lk</name>
+        </author>
+        <link href="https://lkjjr.github.io/D2D/digital-darkroom.html"/>
+        <id>https://lkjjr.github.io/D2D/digital-darkroom.html</id>
+
+        <updated>2026-12-14T12:42:01-05:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    What is a digital darkroom? Where does it come from? What does it do? At its most basic level a digital darkroom is just a metaphor for the process of editing digital images. Here’s a brief overview… The first 100 years In the first 100&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>What is a digital darkroom? Where does it come from? What does it do? <br>At its most basic level a digital darkroom is just a metaphor for the process of editing digital images. Here’s a brief overview…</p>
+<p><span style="text-decoration: underline;">The first 100 years<br></span>In the first 100 or so years of film photography all editing and image enhancements took place in a photo lab. The basics included development of exposed film and the making of prints. Each step provided opportunities “engineer” some aspect(s) of the desired final images. Specialised equipment was required to accommodate the film’s sensitivity to light and the chemical nature of the process. While professional labs handled almost all of the production, there were those dedicated individuals who pursued their own “vision” of process.</p>
+<p>I began my own “darkroom” journey in the late 1970’s. At that time the popularity of the “hobby” insured there were ample supplies of the products needed. Required equipment included 35mm film developing tanks, print trays, a print enlarger and a dedicated timer. The trickiest part was the “light proof” space required for making prints. I was lucky to have a spare (though small) bathroom that served the purpose well. The technology of the day allowed for both black and white and color to be processed an the amateur darkroom. The cost was not cheap, but manageable on a modest enough budget.</p>
+<p><span style="text-decoration: underline;">The digital age<br></span>The digital age changed the “ball game” entirely, though not immediately. In the 70’s and 80’s digital images were quite restricted in comparison to the quality of film-based images due to the computing power required. In those days when processors and storage were measure in megabytes digital images struggled to provide the level of detail needed. Fortunately computing power advanced quickly. As the 20<sup>th</sup> century wound down digital photography was becoming a real and practical alternative.</p>
+<p>The first consumer level imaging editing applications were very basic. Limited image editing pointed the way to applications that soon grew into sophisticated programs that provided photographers the sort of “control” once only available with film-based image. Adobe’s Photoshop became the standard, so much so that, before long, the new verb “photoshop” entered the lexicon.</p>
+<p>My first use came with the application Adobe Photoshop Elements. This was a trimmed down version of the full app (which sold for over $300). Believe I paid around $60. “Elements” provided access to functions to adjust exposure, contrast, color, reduce red-eye, and various other adjustments. Through my work workplace I was able to use the full package and explore some of the more advanced features of the program. For me this was the first realization of a digital darkroom- no chemicals, no tanks, no enlarger, no more working in the dark.</p>
+<p><span style="text-decoration: underline;">RAW processing – the digital darkroom arrives<br></span>As the 21<sup>st</sup> century began digital photography had matured to the point it could challenge film quality with the computing power available to the average home user. Camera quality and functions produced excellent images that could be printed with very satisfying results. The files this equipment produced were processed in camera and output (generally in jpeg format) to produce high image quality in manageable sizes.</p>
+<p>The next step was significant. In the early 2000’s camera manufacturers began to offer the availability of “raw” unprocessed image file along with the processed jpeg file. RAW files contain all of the digital information recorded inside the camera and allow for external image processing with all of that data available. For the first time a truly “digital negative” was a reality.</p>
+<p>More details, and some finer points of RAW image processing will come to the blog over time. For now the images below will walk you through an example taking a RAW image through several steps to a finished image. I’ve borrowed an image from a photographer whose work I enjoy following- Marc R. (Marc Roovers). His blog “<a href="https://marcrphoto.wordpress.com/">Open Source Photography</a>” has been a helpful guide for me, not to mention an excellent source of inspiring images. (More detail on my “Links” page.)</p>
+<p align="center">……………………………………….</p>
+<p>Open Source Photography sponsors a “RAW Image Challenge” from time to time. Followers of the blog are invited to use a RAW image file and “develop” it, through their own preferred workflow. All resulting contributions are included of the blog for display and comparison. The image below is from the Winter 2026 challenge.</p>
+<div class="gallery-wrapper"><div class="gallery" data-translation="Add images" data-columns="1" data-is-empty="false">
+<figure class="gallery__item"><a href="https://lkjjr.github.io/D2D/media/posts/12/gallery/1winter.webp" data-size="1200x895"><img loading="lazy" src="https://lkjjr.github.io/D2D/media/posts/12/gallery/1winter-thumbnail.webp" alt="" width="720" height="537"></a>
+<figcaption>RAW Image</figcaption>
+</figure>
+<figure class="gallery__item"><a href="https://lkjjr.github.io/D2D/media/posts/12/gallery/2winter-exp.webp" data-size="1200x895"><img loading="lazy" src="https://lkjjr.github.io/D2D/media/posts/12/gallery/2winter-exp-thumbnail.webp" alt="" width="720" height="537"></a>
+<figcaption>Exposure Adjusted</figcaption>
+</figure>
+<figure class="gallery__item"><a href="https://lkjjr.github.io/D2D/media/posts/12/gallery/3winter-cont.webp" data-size="1200x895"><img loading="lazy" src="https://lkjjr.github.io/D2D/media/posts/12/gallery/3winter-cont-thumbnail.webp" alt="" width="720" height="537"></a>
+<figcaption>Contrast Applied</figcaption>
+</figure>
+<figure class="gallery__item"><a href="https://lkjjr.github.io/D2D/media/posts/12/gallery/4winter-sat.webp" data-size="1200x895"><img loading="lazy" src="https://lkjjr.github.io/D2D/media/posts/12/gallery/4winter-sat-thumbnail.webp" alt="" width="720" height="537"></a>
+<figcaption>Color Saturation Increased</figcaption>
+</figure>
+<figure class="gallery__item"><a href="https://lkjjr.github.io/D2D/media/posts/12/gallery/5winter-hicomp.webp" data-size="1200x895"><img loading="lazy" src="https://lkjjr.github.io/D2D/media/posts/12/gallery/5winter-hicomp-thumbnail.webp" alt="Noise Reduced" width="720" height="537"></a>
+<figcaption>Highlights Compressed</figcaption>
+</figure>
+<figure class="gallery__item"><a href="https://lkjjr.github.io/D2D/media/posts/12/gallery/6winter-noise.webp" data-size="1200x895"><img loading="lazy" src="https://lkjjr.github.io/D2D/media/posts/12/gallery/6winter-noise-thumbnail.webp" alt="" width="720" height="537"></a>
+<figcaption>Image Cropped</figcaption>
+</figure>
+<figure class="gallery__item"><a href="https://lkjjr.github.io/D2D/media/posts/12/gallery/8winter-final.webp" data-size="1200x895"><img loading="lazy" src="https://lkjjr.github.io/D2D/media/posts/12/gallery/8winter-final-thumbnail.webp" alt="" width="720" height="537"></a>
+<figcaption>Final, a bit more contrast added</figcaption>
+</figure>
+</div></div>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>Test Flight...</title>
         <author>
